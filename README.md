@@ -8,7 +8,6 @@ bibliotheque python marquent des periodes
 
 | extraverti | introverti |
 | ----- | ----- |
-
 | io, external data | alone |
 | commpetitive about being cooperative | - |
 | cooperate wiht other languages | -- |
